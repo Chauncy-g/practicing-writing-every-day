@@ -1,0 +1,227 @@
+[
+  {
+    "name": "首屏大字提示",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "首屏温和提醒",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "首页 4 个入口",
+    "pass": true,
+    "extra": "count=4"
+  },
+  {
+    "name": "进入准备清单",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "清单 8 项",
+    "pass": true,
+    "extra": "count=8"
+  },
+  {
+    "name": "未完成时按钮禁用",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "未完成提示",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "部分勾选仍禁用",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "一键全选后可开始",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "重置后清空",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "全选后按钮文案",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "进入计时页",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "计时初始 00:00",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "计时在走",
+    "pass": true,
+    "extra": "00:01"
+  },
+  {
+    "name": "暂停后不走",
+    "pass": true,
+    "extra": "00:01"
+  },
+  {
+    "name": "继续后又在走",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "不足 1 分钟有温和提示",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "补录后显示今日已练字",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "补录出现成就弹窗",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "首次打卡成就文案",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "首页已打卡状态",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "进入打卡记录页",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "统计卡片",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "成就徽章",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "柱状图存在",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "热力图 30 格",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "进度条存在",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "日历有红果",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "进入设置页",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "关于说明",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "提醒时间控件",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "导出 JSON",
+    "pass": true,
+    "extra": "hongguo-daican-2026-12-25.json"
+  },
+  {
+    "name": "导出内容含打卡记录",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "刷新后数据仍在",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "清空需二次确认",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "取消清空后数据保留",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "方法页说明",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "方法页两个大按钮",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "碑帖唤起失败降级提示",
+    "pass": true,
+    "extra": "没能自动打开「掌上碑帖」。  请打开 iPad 上的掌上碑帖，选择今天要练的字帖。  再试一次"
+  },
+  {
+    "name": "宽度 375 无横向溢出",
+    "pass": true,
+    "extra": "overflow=0"
+  },
+  {
+    "name": "宽度 430 无横向溢出",
+    "pass": true,
+    "extra": "overflow=0"
+  },
+  {
+    "name": "所有可见按钮高度≥52px",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "Service Worker 已注册",
+    "pass": true,
+    "extra": ""
+  },
+  {
+    "name": "manifest 可读",
+    "pass": true,
+    "extra": "红果代餐 · 每天练字|4"
+  },
+  {
+    "name": "无页面 JS 错误",
+    "pass": true,
+    "extra": ""
+  }
+]

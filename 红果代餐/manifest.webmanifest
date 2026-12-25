@@ -1,0 +1,23 @@
+{
+  "name": "红果代餐 · 每天练字",
+  "short_name": "红果代餐",
+  "description": "提醒练字、记录打卡的温暖小工具。只做提醒和记录，不限制其他 App。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF4E8",
+  "theme_color": "#C63C2F",
+  "categories": ["lifestyle", "health"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "开始练字", "url": "./index.html#/prepare?next=1" },
+    { "name": "打卡记录", "url": "./index.html#/stats" }
+  ]
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#C63C2F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="红果代餐">
+<meta name="description" content="提醒练字、记录打卡的温暖小工具。只做提醒和记录，不限制其他 App。">
+<title>红果代餐 · 今天练字了吗</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="stylesheet" href="./assets/theme.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="btnHome" type="button" aria-label="回到首页">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.2 12 4l8 7.2v8.3a1 1 0 0 1-1 1h-4.4v-5.6H9.4v5.6H5a1 1 0 0 1-1-1z" fill="currentColor"/></svg>
+  </button>
+  <div class="brand-mini">
+    <img src="./icons/favicon.svg" alt="" width="26" height="26">
+    <span>红果代餐</span>
+  </div>
+  <button class="icon-btn" id="btnSettings" type="button" aria-label="设置">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2zm8.2 3.6c0-.5 0-1-.1-1.5l2-1.6-2-3.4-2.4 1a8.4 8.4 0 0 0-2.6-1.5L14.7 2.6h-4l-.4 2.4a8.4 8.4 0 0 0-2.6 1.5l-2.4-1-2 3.4 2 1.6a9.6 9.6 0 0 0 0 3l-2 1.6 2 3.4 2.4-1a8.4 8.4 0 0 0 2.6 1.5l.4 2.4h4l.4-2.4a8.4 8.4 0 0 0 2.6-1.5l2.4 1 2-3.4-2-1.6c.1-.5.1-1 .1-1.5z" fill="currentColor"/></svg>
+  </button>
+</header>
+
+<main id="app" class="page" role="main" tabindex="-1"></main>
+
+<div id="overlayRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="./assets/db.js"></script>
+<script src="./assets/charts.js"></script>
+<script src="./assets/ui.js"></script>
+<script src="./assets/views.js"></script>
+<script src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sessions": [
+    {
+      "id": "smy30w05ox15oc",
+      "date": "2026-12-25",
+      "startAt": "2026-12-25T03:45:00.000Z",
+      "endAt": "2026-12-25T04:00:00.000Z",
+      "minutes": 15,
+      "note": "练了永字八法",
+      "source": "manual"
+    }
+  ],
+  "checklist": {
+    "bi": true,
+    "felt": true,
+    "weight": true,
+    "water": true,
+    "book": true,
+    "light": true,
+    "sit": true,
+    "mute": true
+  },
+  "settings": {
+    "remindTime": "07:30",
+    "notifyEnabled": false,
+    "lastNotifiedDate": ""
+  },
+  "achievements": {
+    "first": "2026-12-25T13:25:01.260Z"
+  },
+  "timer": null
+}
